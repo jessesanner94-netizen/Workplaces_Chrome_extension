@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+.app {
+  width: 420px;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #dbe3f0;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.row,
+.headerRow,
+.itemActions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.headerRow {
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.itemActions {
+  flex-wrap: wrap;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #c9d4e5;
+  border-radius: 10px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #3b82f6;
+}
+
+button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  opacity: 0.95;
+}
+
+button.secondary {
+  background: #64748b;
+}
+
+button.danger {
+  background: #dc2626;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item {
+  border: 1px solid #dbe3f0;
+  border-radius: 10px;
+  padding: 10px;
+  background: #fbfdff;
+}
+
+.itemTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.itemName {
+  font-weight: 700;
+  word-break: break-word;
+}
+
+.meta {
+  font-size: 12px;
+  color: #475569;
+  margin-top: 4px;
+}
+
+.preview {
+  font-size: 12px;
+  color: #334155;
+  max-height: 54px;
+  overflow: hidden;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+
+.hint,
+.status,
+.empty {
+  font-size: 12px;
+  color: #475569;
+}
+
+.status {
+  min-height: 18px;
+  margin: 0;
+}
+
+/* Inline rename row */
+.renameRow {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.renameRow input {
+  flex: 1;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+.renameRow button {
+  padding: 6px 10px;
+  font-size: 12px;
+}

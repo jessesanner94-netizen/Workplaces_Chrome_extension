@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workplace Snapshot</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Workplace Snapshot</h1>
+
+      <section class="card">
+        <label for="workplaceName">New workplace name</label>
+        <div class="row">
+          <input id="workplaceName" type="text" placeholder="Example: Morning research" />
+          <button id="saveBtn">Save current tabs</button>
+        </div>
+        <p class="hint">Saves every open tab from the current Chrome window.</p>
+      </section>
+
+      <section class="card">
+        <div class="headerRow">
+          <h2>Saved workplaces</h2>
+          <button id="refreshBtn" class="secondary">Refresh</button>
+        </div>
+        <div id="workplacesList" class="list"></div>
+      </section>
+
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

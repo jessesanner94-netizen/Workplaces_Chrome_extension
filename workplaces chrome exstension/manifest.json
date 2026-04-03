@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Workplace Snapshot",
+  "version": "1.0.0",
+  "description": "Save tabs from the current window as named workplaces and reopen them later.",
+  "permissions": ["tabs", "storage"],
+  "action": {
+    "default_title": "Workplace Snapshot",
+    "default_popup": "popup.html"
+  }
+}
